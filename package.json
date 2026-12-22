@@ -1,0 +1,13 @@
+{
+  "name": "koyl-product-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scroll-driven 3D concept website for a fictional drink brand",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --legal-comments=eof --outfile=site/js/koyl.js",
+    "start": "python3 -m http.server 4340 --bind 127.0.0.1 -d site"
+  },
+  "dependencies": { "three": "0.188.0" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>KOYL | Sparkling juice under a black skin</title>
+    <meta
+      name="description"
+      content="Sparkling pomegranate, kiwi and black grape juice in a matte black can. Scroll to peel it."
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content="KOYL: Peel the dark" />
+    <meta property="og:image" content="img/poster.jpg" />
+    <link rel="icon" href="img/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#choose">Skip to the flavours</a>
+    <div id="stage" aria-hidden="true"></div>
+    <i id="load" aria-hidden="true"></i>
+    <header>
+      <a class="logo" href="#top" aria-label="KOYL, back to top">KOYL</a>
+      <nav>
+        <a href="#choose">Flavours</a
+        ><button id="bag-open" type="button">Bag <span id="bag-count">0</span></button>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="pin">
+          <div class="line" data-in="-1,-1,.5,.95">
+            <h1>Peel<br />the dark</h1>
+            <p class="sub">Sparkling juice in three flavours</p>
+          </div>
+          <p class="hint" data-in="-1,-1,.25,.6">Scroll to peel</p>
+        </div>
+      </section>
+      <section class="ch">
+        <div class="pin">
+          <div class="line" data-in=".56,.64,.76,.81">
+            <p class="tag">Pomegranate</p>
+            <h2>Tart first, sweet if you wait.</h2>
+          </div>
+        </div>
+      </section>
+      <section class="ch short">
+        <div class="pin">
+          <div class="line" data-in=".56,.64,.71,.77">
+            <p class="tag">Kiwi</p>
+            <h2>Sour enough to wake the room.</h2>
+          </div>
+        </div>
+      </section>
+      <section class="ch short">
+        <div class="pin">
+          <div class="line" data-in=".56,.64,.71,.77">
+            <p class="tag">Black Grape</p>
+            <h2>Black skin, violet all the way down.</h2>
+          </div>
+        </div>
+      </section>
+      <section class="choose">
+        <span class="anchor" id="choose"></span>
+        <div class="pin">
+          <div class="top" data-in=".12,.24,.54,.63"><h2>Which one lights up?</h2></div>
+          <div id="pick" role="group" aria-label="Choose a flavour" data-in=".12,.24,.54,.63">
+            <button type="button">Pomegranate</button><button type="button">Kiwi</button
+            ><button type="button">Black Grape</button>
+          </div>
+        </div>
+      </section>
+      <section class="buy">
+        <div class="pin">
+          <div class="line" data-in=".22,.45,2,2">
+            <p class="tag" data-flavour>Pomegranate</p>
+            <h2>Take it cold and peel it slow.</h2>
+            <button id="add" type="button">Add to bag</button
+            ><small>Sparkling juice, 330 ml can</small>
+          </div>
+        </div>
+      </section>
+    </main>
+    <dialog id="bag" aria-labelledby="bag-title">
+      <h2 id="bag-title">Your bag</h2>
+      <button id="bag-close" type="button" aria-label="Close bag">×</button>
+      <p id="bag-empty">Nothing in here yet.</p>
+      <ul id="bag-list"></ul>
+      <button id="checkout" type="button">Checkout</button>
+      <p id="bag-note" role="status"></p>
+    </dialog>
+    <script type="module" src="js/koyl.js"></script>
+  </body>
+</html>
