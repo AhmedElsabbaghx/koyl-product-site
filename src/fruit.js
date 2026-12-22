@@ -1,3 +1,4 @@
+/*! © 2026 Ahmed Elsabbagh. All rights reserved. */
 // Fruit built from code: pomegranate arils, kiwi slices, black grapes, plus loose juice drops.
 import * as THREE from 'three';
 // Seeded random numbers, so the fruit looks the same on every visit

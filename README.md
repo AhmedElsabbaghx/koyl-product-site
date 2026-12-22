@@ -38,3 +38,8 @@ npm run build
 ## Third-party
 - three.js, MIT License: `third-party/three.js-LICENSE.txt`
 - Archivo font, SIL Open Font License: `site/fonts/ARCHIVO-LICENSE`
+
+## Author and rights
+Designed and built by **Ahmed Elsabbagh**.
+
+© 2026 Ahmed Elsabbagh. All rights reserved. The code is public for viewing only: see [LICENSE](LICENSE).

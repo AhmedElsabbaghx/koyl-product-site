@@ -1,3 +1,4 @@
+/*! © 2026 Ahmed Elsabbagh. All rights reserved. */
 // The bag: counts per flavour, kept in localStorage. It is a demo and takes no orders.
 const $ = (s) => document.querySelector(s),
   key = 'koyl-bag';

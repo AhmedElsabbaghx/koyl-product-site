@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "Scroll-driven 3D concept website for a fictional drink brand",
+  "author": "Ahmed Elsabbagh",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "scripts": {
     "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --legal-comments=eof --outfile=site/js/koyl.js",

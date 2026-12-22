@@ -1,3 +1,4 @@
+/*! © 2026 Ahmed Elsabbagh. All rights reserved. */
 // KOYL can: metal body + a black skin cut as one helical strip that unwinds.
 import * as THREE from 'three';
 
